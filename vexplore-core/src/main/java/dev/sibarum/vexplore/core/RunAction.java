@@ -4,7 +4,7 @@ import dev.sibarum.vexplore.core.Messages.Progress;
 import dev.sibarum.vexplore.core.Messages.Ran;
 import dev.sibarum.vexplore.core.Messages.Run;
 import dev.sibarum.vexplore.core.Messages.Stop;
-import dev.vexelray.framework.api.Source;
+import dev.vexelray.runtime.api.Source;
 import sibarum.atchung.Sender;
 
 /**

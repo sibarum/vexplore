@@ -5,7 +5,7 @@ import dev.sibarum.vexplore.core.Messages.Stirred;
 import dev.sibarum.vexplore.core.Messages.Unwatch;
 import dev.sibarum.vexplore.core.Messages.Unwatched;
 import dev.sibarum.vexplore.core.Messages.Watch;
-import dev.vexelray.framework.api.Source;
+import dev.vexelray.runtime.api.Source;
 import sibarum.atchung.Sender;
 
 import java.io.IOException;

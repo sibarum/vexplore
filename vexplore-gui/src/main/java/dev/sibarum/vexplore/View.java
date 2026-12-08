@@ -48,7 +48,7 @@ import dev.sibarum.vexplore.core.Messages.Undo;
 import dev.sibarum.vexplore.core.Messages.Use;
 import dev.sibarum.vexplore.core.Plan;
 import dev.sibarum.vexplore.core.Preview;
-import dev.vexelray.framework.api.Subscribe;
+import dev.vexelray.runtime.api.Subscribe;
 import dev.vexelray.framework.core.PickFile;
 import dev.vexelray.framework.core.WindowOpened;
 import dev.vexelray.gui.core.Feed;
@@ -106,7 +106,7 @@ import java.util.Optional;
  * its payload, beside the record in {@code Messages}, so the processor sees every message the view can send without
  * reading a line of its body (ROADMAP fork 5).
  */
-@dev.vexelray.framework.api.View
+@dev.vexelray.runtime.api.View
 final class View {
 
     /**

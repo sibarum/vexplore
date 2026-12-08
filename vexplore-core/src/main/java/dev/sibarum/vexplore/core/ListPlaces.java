@@ -3,7 +3,7 @@ package dev.sibarum.vexplore.core;
 import dev.sibarum.vexplore.core.Messages.Place;
 import dev.sibarum.vexplore.core.Messages.Places;
 import dev.sibarum.vexplore.core.Messages.PlacesWanted;
-import dev.vexelray.framework.api.Job;
+import dev.vexelray.runtime.api.Job;
 
 import java.nio.file.FileSystems;
 import java.nio.file.Files;

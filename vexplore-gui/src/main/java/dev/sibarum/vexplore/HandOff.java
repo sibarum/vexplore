@@ -3,7 +3,7 @@ package dev.sibarum.vexplore;
 import dev.sibarum.vexplore.core.Messages.App;
 import dev.sibarum.vexplore.core.Messages.HandedOff;
 import dev.sibarum.vexplore.core.Messages.Handing;
-import dev.vexelray.framework.api.Job;
+import dev.vexelray.runtime.api.Job;
 import dev.vexelray.framework.shell.Apps;
 import dev.vexelray.os.NativePlatform;
 

@@ -1,6 +1,6 @@
 package dev.sibarum.vexplore.core;
 
-import dev.vexelray.framework.api.Configuration;
+import dev.vexelray.runtime.api.Configuration;
 
 /**
  * What this module is made of: the {@link Explorer}, the jobs that touch the disk, {@link RunAction}, the source

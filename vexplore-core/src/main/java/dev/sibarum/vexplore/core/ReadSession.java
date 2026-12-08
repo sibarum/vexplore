@@ -3,9 +3,9 @@ package dev.sibarum.vexplore.core;
 import dev.sibarum.vexplore.core.Messages.Mark;
 import dev.sibarum.vexplore.core.Messages.Recall;
 import dev.sibarum.vexplore.core.Messages.Recalled;
-import dev.vexelray.framework.api.Job;
+import dev.vexelray.runtime.api.Job;
 import dev.vexelray.runtime.core.Launch;
-import dev.vexelray.gui.core.app.Settings;
+import dev.vexelray.runtime.home.Settings;
 
 import java.nio.file.InvalidPathException;
 import java.nio.file.Path;
