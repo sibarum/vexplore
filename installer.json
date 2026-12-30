@@ -16,7 +16,7 @@
       {
         "name": "vexplore",
         "source": "vexplore-gui/target/vexplore.exe",
-        "icon": "vexplore-gui/src/main/rc/vexplore.ico",
+        "icon": "vexplore-gui/target/generated-rc/vexplore.ico",
         "addToPath": true,
         "shortcuts": { "desktop": true, "startMenu": true, "label": "Vexplore" }
       },
@@ -35,7 +35,7 @@
         "name": "vexplore",
         "appId": "dev.sibarum.vexplore",
         "source": "vexplore-gui/target-linux/vexplore",
-        "icon": "vexplore-gui/src/main/rc/vexplore.ico",
+        "icon": "vexplore-gui/target-linux/generated-rc/vexplore.ico",
         "addToPath": true,
         "shortcuts": { "desktop": true, "startMenu": true, "label": "Vexplore" }
       },

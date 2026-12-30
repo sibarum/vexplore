@@ -20,9 +20,8 @@ import dev.vexelray.framework.automation.AutomationStarter;
  *       altogether.</li>
  * </ul>
  *
- * <p>The processor generates {@code VexploreAppWiring} from this. {@code icon} is the mark the window wears: the
- * same file {@code src/main/rc/vexplore.rc} links into the executable, which the pom puts on the class path.
- * Draw your own, render it to an {@code .ico}, and replace that one file; see the README, <i>The icon</i>.
+ * <p>The processor generates {@code VexploreAppWiring} from this. {@code icon} is the mark the window wears and
+ * the executable has, which the build makes from its drawing in {@code src/main/rc}; see the README, <i>The icon</i>.
  */
 @VexelApp(name = Vexplore.APP, title = Vexplore.TITLE, width = Vexplore.W, height = Vexplore.H,
         icon = Vexplore.ICON, starters = {AutomationStarter.class, Core.class})
